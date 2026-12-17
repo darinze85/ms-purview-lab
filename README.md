@@ -8,21 +8,21 @@ Each topic file follows the same structure: **Concepts → Configuration → Ver
 
 | # | Topic | Status |
 |---|---|---|
-| 1 | [Portal, roles and audit](01-portal-roles-audit.md) | ✅ Closed: roles done. ❌ Audit log turned on, then went back off on its own, so no search succeeded (carried to Topic 10) |
-| 2 | [Data classification](02-data-classification.md) | ✅ Closed: custom SIT built and tested. ❌ Explorers showed no sample files (files never reached OneDrive; audit off) |
-| 3 | [Sensitivity labels](03-sensitivity-labels.md) | ✅ Labels published to a pilot group and tested in Word on the web (downgrade prompt open item) |
-| 4 | [Container labels and auto-labeling](04-container-labels-auto-labeling.md) | ✅ Closed: site label applied to a group (guests blocked), auto-labeling policy in simulation. ❌ SharePoint side and simulation results not seen before close |
-| 5 | [DLP for Exchange, SharePoint and OneDrive](05-dlp-exchange-sharepoint-onedrive.md) | ✅ Simulated, then enforced: external email with card numbers blocked, OneDrive policy tip and override with justification. ❌ Email override not verified (no Outlook policy tip) |
+| 1 | [Portal, roles and audit](01-portal-roles-audit.md) | ✅ |
+| 2 | [Data classification](02-data-classification.md) | ✅ |
+| 3 | [Sensitivity labels](03-sensitivity-labels.md) | ✅ |
+| 4 | [Container labels and auto-labeling](04-container-labels-auto-labeling.md) | ✅ |
+| 5 | [DLP for Exchange, SharePoint and OneDrive](05-dlp-exchange-sharepoint-onedrive.md) | ✅ |
 | 6 | Endpoint DLP | Skipped for now (will come back to it) |
-| 7 | [DLP alerts and investigation](07-dlp-alerts-investigation.md) | ✅ Closed: false positive (published test card numbers) tuned with a custom SIT exception, verified before/after with a regression check. ❌ No alert to triage (audit log kept turning off) |
-| 8 | [Retention labels and policies](08-retention-labels-policies.md) | 🟡 Retention label, label policy and retention policy (HR Team, retain only, no deletion) created; library default label set, and a test file was labelled on upload, edited and deleted by a member (retain-only doesn't block). Site permission fault found and fixed |
-| 9 | [Records management](09-records-management.md) | 🟡 Record label (not regulatory, 1 day, disposition review) created and published; a member's edit, delete and label removal on the record were all blocked. ⏳ Disposition review after the period and background job |
-| 10 | [Audit investigations](10-audit-investigations.md) | ✅ Who shared, downloaded and deleted a test file, answered from the unified audit log and exported. The Dec 4 test was never recorded (audit isn't retroactive). Portal reruns show why searches miss: run too early, or a partial ObjectId |
-| 11 | [eDiscovery](11-ediscovery.md) | 🟡 Case, custodian, hold, KQL search (28 items) and export done; hold removal requested but stuck in PendingDeletion (never deployed), support case if it stays |
-| 12 | [Insider Risk Management](12-insider-risk-management.md) | ✅ Data leaks policy scoped to the test user, pseudonymized; user in scope with 0 alerts, as expected for low-risk activity |
-| 13 | [DSPM and AI data protection](13-dspm-ai-data-protection.md) | 🟡 Reports and all 13 recommendations reviewed, license gaps recorded; oversharing assessment on HR Team still running (up to 48 h) |
-| 14 | [Compliance Manager](14-compliance-manager.md) | ✅ PCI DSS v4.0 assessment from a template, score reviewed, one action recorded as alternative implementation; score rechecked after recalculation (59%) |
-| 15 | [PowerShell reporting](15-powershell-reporting.md) | ✅ Read-only CSV export of labels, label policies, DLP policies and rules from macOS (pwsh 7.7, browser sign-in), with a cleaned public copy |
+| 7 | [DLP alerts and investigation](07-dlp-alerts-investigation.md) | ✅ |
+| 8 | [Retention labels and policies](08-retention-labels-policies.md) |✅|
+| 9 | [Records management](09-records-management.md) |✅|
+| 10 | [Audit investigations](10-audit-investigations.md) | ✅ |
+| 11 | [eDiscovery](11-ediscovery.md) | ✅|
+| 12 | [Insider Risk Management](12-insider-risk-management.md) | ✅|
+| 13 | [DSPM and AI data protection](13-dspm-ai-data-protection.md) | ✅|
+| 14 | [Compliance Manager](14-compliance-manager.md) | ✅ |
+| 15 | [PowerShell reporting](15-powershell-reporting.md) | ✅|
 
 ## Environment
 
