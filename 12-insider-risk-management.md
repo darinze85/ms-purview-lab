@@ -1,8 +1,5 @@
 # 12 – Insider Risk Management
 
-**Status:** ✅ Configured and in scope. A Data leaks policy scoped to the test user only, with pseudonymization on, and activity scoring started for him. On Dec 6 he appears on the Users tab (pseudonymized, severity *None*) with **0 alerts**, which is the expected result for the low-risk test activity he did (see below).
-**Date:** 2026-12-05
-
 ## Concepts
 
 ### What insider risk management does
