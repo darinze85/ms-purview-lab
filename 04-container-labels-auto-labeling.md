@@ -1,7 +1,5 @@
 # 04 – Container labels and auto-labeling
 
-**Status:** ✅ Closed: container labels on, site label published, **HR Team labelled and guests blocked at the group level** ✅, auto-labeling policy **created in simulation** ✅. Two things weren't finished: SharePoint hadn't picked up the label yet, and there are no simulation results (see Verification)
-**Date:** 2026-12-04
 
 ## Concepts
 
