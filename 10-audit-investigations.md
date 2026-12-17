@@ -1,8 +1,5 @@
 # 10 – Audit investigations
 
-**Status:** ✅ All three questions answered from the unified audit log: **who shared, who downloaded and who deleted** a test file, with times to the second, exported to CSV. The audit fault carried from Topics 1 and 7 had cleared by Dec 5, but the first test (Dec 4) was never recorded. The portal searches confirmed two lessons: a search that runs before ingestion returns nothing, and a partial ObjectId doesn't match a SharePoint file's URL.
-**Date:** 2026-12-05
-
 ## Concepts
 
 ### What the unified audit log is
