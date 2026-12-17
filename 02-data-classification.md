@@ -1,7 +1,6 @@
 # 02 – Data classification
 
-**Status:** ✅ Closed: custom SIT built and tested ✅. Content explorer and Activity explorer **never showed the sample files** (see *Final recheck*): the files weren't actually in Daniel's OneDrive, and the audit log from Topic 1 was off
-**Date:** 2026-12-04
+
 
 ## Concepts
 
