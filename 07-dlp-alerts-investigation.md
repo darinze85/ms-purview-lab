@@ -1,7 +1,5 @@
 # 07 – DLP alerts and investigation
 
-**Status:** ✅ Closed, with one open failure: false positive found, tuned and verified (before/after, plus a regression check) ✅. ❌ No DLP alert to triage: the unified audit log kept turning itself off, so no rule matches were recorded and no alert was raised
-**Date:** 2026-12-04
 
 ## Concepts
 
