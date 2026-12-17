@@ -1,6 +1,6 @@
 # 03 – Sensitivity labels
 
-**Status:** ✅ Done in Word on the web (one open item: the downgrade justification prompt didn't appear; desktop app not tested)
+
 **Date:** 2026-12-04
 
 ## Concepts
