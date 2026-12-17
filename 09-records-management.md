@@ -1,7 +1,6 @@
 # 09 – Records management
 
-**Status:** 🟡 Record label created, published and **tested** ✅: a member labelled a file as a record, and editing, deleting and removing the label were all blocked. ⏳ The disposition review needs the 1-day period plus Microsoft's background job (up to 7 days)
-**Date:** 2026-12-04
+
 
 ## Concepts
 
