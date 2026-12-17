@@ -1,8 +1,5 @@
 # 14 – Compliance Manager
 
-**Status:** ✅ One assessment created from a regulation template (PCI DSS v4.0), the score reviewed before and after, and one improvement action updated with an honest status and evidence notes. The score didn't move at first; after Microsoft's background recalculation it read 59% across all three assessments, and the write-up explains both.
-**Date:** 2026-12-05
-
 ## Concepts
 
 ### What Compliance Manager does
