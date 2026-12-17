@@ -1,7 +1,5 @@
 # 01 – Portal, roles and audit
 
-**Status:** ✅ Closed, with one open failure: roles done; the unified audit log turned on at 14:43 UTC but **read `False` again at 16:35 UTC**, so no audit search has succeeded yet (see 8). Carried forward to Topic 10 (Audit investigations)
-**Date:** 2026-12-04
 
 ## Concepts
 
