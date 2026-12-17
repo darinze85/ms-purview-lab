@@ -1,7 +1,5 @@
 # 05 – DLP for Exchange, SharePoint and OneDrive
 
-**Status:** ✅ Done: simulated, then enforced. Email blocked ✅, OneDrive policy tip and override with justification ✅. ❌ Email override not verified (no policy tip in Outlook on the web)
-**Date:** 2026-12-04
 
 ## Concepts
 
