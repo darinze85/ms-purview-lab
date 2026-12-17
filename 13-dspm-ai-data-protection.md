@@ -1,7 +1,5 @@
 # 13 – DSPM and AI data protection
 
-**Status:** 🟡 Posture reports, objectives, setup tasks and all 13 remediation actions reviewed ✅. One recommendation applied: a data risk assessment for oversharing, scoped to the HR Team site ✅. ⏳ The scan takes up to 48 hours.
-**Date:** 2026-12-05
 
 ## Concepts
 
