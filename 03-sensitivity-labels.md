@@ -1,8 +1,5 @@
 # 03 – Sensitivity labels
 
-
-**Date:** 2026-12-04
-
 ## Concepts
 
 ### What a sensitivity label does
