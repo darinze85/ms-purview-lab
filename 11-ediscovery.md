@@ -1,8 +1,5 @@
 # 11 – eDiscovery (case, custodian, hold, search, export)
 
-**Status:** 🟡 Case, custodian, hold, search and export done ✅. Hold removal started on Dec 6 and is recorded below. ⏳ The hold is stuck in *PendingDeletion*: it never finished deploying, so it isn't preserving anything, but it can't be deleted until Microsoft's back end releases it.
-**Date:** 2026-12-05
-
 ## Scenario
 "Did the test user send payment card data outside the company?" The evidence is the dummy card-number emails and files from the DLP topics (5 and 7), in **daniel@blanny.us**'s mailbox and OneDrive.
 
