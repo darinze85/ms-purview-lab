@@ -1,7 +1,5 @@
 # 15 – PowerShell reporting (read-only CSV export)
 
-**Status:** ✅ Sensitivity labels, label policies, DLP policies and DLP rules exported to CSV from the Mac with Security & Compliance PowerShell. Read-only (`Get-*` cmdlets only). Sign-in method and installation issues recorded.
-**Date:** 2026-12-05
 
 ## Why report from PowerShell
 The portal shows one policy at a time, and in this lab its policy panels sometimes never finished loading (Topic 5). A script gives the **whole configuration in one file**: easy to diff before and after a change, to attach to a change request, or to hand to an auditor. It's also repeatable, so the report reads the same way every time.
