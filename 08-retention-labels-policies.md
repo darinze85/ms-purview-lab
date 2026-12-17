@@ -1,7 +1,5 @@
 # 08 – Retention labels and policies
 
-**Status:** ✅ Retention label, label policy and retention policy created and read back. On Dec 6 the label was set as the HR Team **library default**, a test file picked it up automatically on upload, was edited, and was deleted by the test user. ⏳ Checking the Preservation Hold library needs a site admin (it's hidden from members)
-**Date:** 2026-12-04
 
 ## Concepts
 
